@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - ESP32-C3 Zero Case Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="brandbar">
+      <a class="logo-link" href="index.html" aria-label="Go to home page">
+        <img src="assets/logo.svg" alt="ESP32 Case Project logo">
+        <span>ESP32-C3 Case</span>
+      </a>
+      <div>
+        <h1>Contact</h1>
+        <p>Feedback and project testing form</p>
+      </div>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="prototype1.html">Prototype 1</a>
+        <a href="prototype2.html">Prototype 2</a>
+        <a href="final.html">Final Design</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h2>Contact and Feedback</h2>
+        <p>This form can be used by a teacher, Lewis, or a peer tester to send feedback about the ESP32-C3 Zero protective case website and final design.</p>
+        <p>The website is static, so the form displays a confirmation message on the page. For submission evidence, take a screenshot of the completed form or send the feedback by email/message as instructed by the teacher.</p>
+      </div>
+      <img src="assets/final.png" alt="Final ESP32-C3 Zero protective case model">
+    </section>
+
+    <section>
+      <h2>Project Contact Form</h2>
+      <form id="contact-form" class="contact-form">
+        <div class="form-grid">
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+        </div>
+        <label>
+          Role
+          <select name="role" required>
+            <option value="">Select one</option>
+            <option>Teacher</option>
+            <option>Lewis / peer tester</option>
+            <option>Classmate</option>
+            <option>Other reviewer</option>
+          </select>
+        </label>
+        <label>
+          Feedback area
+          <select name="feedback-area" required>
+            <option value="">Select one</option>
+            <option>Website navigation</option>
+            <option>Prototype design</option>
+            <option>Final case design</option>
+            <option>Accessibility</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="6" required placeholder="Write feedback or questions here"></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit">Submit feedback</button>
+          <button type="reset" class="secondary">Clear</button>
+        </div>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>Mohammed Alhendi - ESP32-C3 Zero Protective Case</footer>
+  <script src="script.js"></script>
+</body>
+</html>

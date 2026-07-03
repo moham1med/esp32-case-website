@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" role="img" aria-labelledby="title desc">
+  <title id="title">ESP32 Case Project logo</title>
+  <desc id="desc">Stylised microcontroller protective case logo</desc>
+  <rect width="240" height="80" rx="14" fill="#24343c"/>
+  <rect x="22" y="18" width="70" height="44" rx="8" fill="#e7f0f2"/>
+  <rect x="34" y="28" width="46" height="24" rx="4" fill="#6aa3a8"/>
+  <circle cx="104" cy="25" r="5" fill="#9ed6b7"/>
+  <circle cx="104" cy="40" r="5" fill="#9ed6b7"/>
+  <circle cx="104" cy="55" r="5" fill="#9ed6b7"/>
+  <path d="M120 25h20m-20 15h30m-30 15h20" stroke="#9ed6b7" stroke-width="5" stroke-linecap="round"/>
+  <text x="158" y="36" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">ESP32</text>
+  <text x="158" y="56" fill="#d6e0e3" font-family="Arial, Helvetica, sans-serif" font-size="14">Case</text>
+</svg>
